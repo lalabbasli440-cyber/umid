@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evsiz şəxslərin reabilitasiya prosesi</title>
+<meta name="description" content="Evsiz şəxslərin qeydiyyatdan keysin bağlanmasınadək reabilitasiya mərhələləri.">
+<style>
+:root{
+  --bg:#f3f6f8; --card:#ffffff; --ink:#14232e; --muted:#51636f;
+  --line:#c9d6de; --accent:#0e5a6b; --accent-soft:#dcedf0; --mark:#f2c14e;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1a21; --card:#162530; --ink:#e8eff3; --muted:#9db0bc;
+        --line:#2b4050; --accent:#6cc4d6; --accent-soft:#1b3641; --mark:#f2c14e;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.65;font-size:17px}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+header{max-width:1000px;margin:0 auto;padding:72px 24px 40px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(2rem,5vw,3.4rem);
+  line-height:1.15;margin:0 0 20px;max-width:18ch}
+header p{max-width:60ch;color:var(--muted);margin:0 0 28px}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;
+  color:var(--ink);font-size:.9rem;background:var(--card)}
+nav a:hover{border-color:var(--accent);color:var(--accent)}
+main{max-width:1000px;margin:0 auto;padding:0 24px 40px}
+ol.path{list-style:none;margin:0;padding:0;position:relative}
+ol.path::before{content:"";position:absolute;left:23px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.step{position:relative;padding-left:72px;margin-bottom:32px}
+.num{position:absolute;left:0;top:0;width:48px;height:48px;border-radius:50%;
+  background:var(--accent);color:var(--bg);display:grid;place-items:center;
+  font-family:Georgia,serif;font-weight:700;font-size:1.25rem;box-shadow:0 0 0 6px var(--bg)}
+.step section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px 28px}
+h2{font-family:Georgia,serif;font-size:1.45rem;margin:0 0 14px;line-height:1.3}
+ul{margin:0;padding-left:1.2em}
+li{margin-bottom:10px}
+li::marker{color:var(--accent)}
+b{font-weight:650;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--mark) 45%,transparent) 62%)}
+.note{margin-top:14px;padding:12px 16px;background:var(--accent-soft);border-radius:8px;font-size:.95rem}
+footer{max-width:1000px;margin:0 auto;padding:24px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:560px){
+  .step{padding-left:60px}
+  .num{width:40px;height:40px;font-size:1.05rem}
+  ol.path::before{left:19px}
+  .step section{padding:18px}
+}
+@media print{body{background:#fff;color:#000}.step section{break-inside:avoid}nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Evsiz şəxslərin reabilitasiya prosesi</h1>
+  <p>İlk qeydiyyatdan keysin bağlanmasınadək altı mərhələ. Hər mərhələdə şəxsin razılığı, məxfiliyi və ehtiyacları əsas götürülür.</p>
+  <nav aria-label="Mərhələlər">
+    <a href="#m1">Qeydiyyat</a>
+    <a href="#m2">FRP</a>
+    <a href="#m3">Sənədləşmə</a>
+    <a href="#m4">Tibbi və psixoloji</a>
+    <a href="#m5">İnteqrasiya</a>
+    <a href="#m6">Monitorinq</a>
+  </nav>
+</header>
+
+<main>
+<ol class="path">
+
+  <li class="step" id="m1">
+    <span class="num" aria-hidden="true">1</span>
+    <section>
+      <h2>Məlumatların toplanması və ilkin qeydiyyat</h2>
+      <ul>
+        <li><b>Fərdi məlumatların qorunması:</b> şəxsin razılığı olmadan şəxsi, tibbi və sosial məlumatlar üçüncü tərəflərə ötürülmür. Bazada şəxsə xüsusi unikal kod (ID) təyin edilir.</li>
+        <li><b>Giriş səviyyələri:</b> sistemə yalnız səlahiyyətli sosial işçilər və mütəxəssislər öz rollarına uyğun məhdud giriş əldə edirlər. Məsələn, tibbi məlumatlara yalnız həkim, sosial göstəricilərə sosial işçi baxa bilər.</li>
+        <li><b>İlkin qiymətləndirmə:</b> evsizlik səbəbi, sağlamlıq vəziyyəti, sənədlərin mövcudluğu və təcili ehtiyaclar (sığınacaq, qida, tibbi yardım) qeydə alınır.</li>
+      </ul>
+      <div class="note">Məxfilik prinsipi bütün mərhələlərdə qüvvədədir.</div>
+    </section>
+  </li>
+
+  <li class="step" id="m2">
+    <span class="num" aria-hidden="true">2</span>
+    <section>
+      <h2>Fərdi reabilitasiya planının (FRP) tərtibi</h2>
+      <ul>
+        <li>Toplanmış məlumatlar əsasında şəxsin ehtiyaclarına uyğun <b>qısamüddətli</b> hədəflər müəyyənləşdirilir: sığınacaq, ilkin tibbi-psixoloji dəstək.</li>
+        <li><b>Uzunmüddətli</b> hədəflər də müəyyənləşdirilir: sənədləşmə, peşə hazırlığı, məşğulluq.</li>
+        <li>Plan şəxsin öz iştirakı və razılığı ilə təsdiqlənir.</li>
+      </ul>
+    </section>
+  </li>
+
+  <li class="step" id="m3">
+    <span class="num" aria-hidden="true">3</span>
+    <section>
+      <h2>Hüquqi və sənədləşmə dəstəyi</h2>
+      <ul>
+        <li>Şəxsiyyət vəsiqəsi, doğum haqqında şəhadətnamə və digər itirilmiş sənədlərin bərpası üçün aidiyyəti qurumlara <b>elektron sorğular</b> göndərilir.</li>
+        <li>Dövlət sosial müavinətləri, pensiya və ya ünvanlı sosial yardım hüquqlarının rəsmiləşdirilməsi təmin olunur.</li>
+      </ul>
+    </section>
+  </li>
+
+  <li class="step" id="m4">
+    <span class="num" aria-hidden="true">4</span>
+    <section>
+      <h2>Tibbi və psixoloji reabilitasiya</h2>
+      <ul>
+        <li>İlkin tibbi müayinə, xroniki və ya yoluxucu xəstəliklərin müalicəsi təşkil edilir.</li>
+        <li>Psixoloji travmaların aradan qaldırılması və asılılıqlarla mübarizə üzrə <b>fərdi və ya qrup terapiyaları</b> aparılır.</li>
+      </ul>
+    </section>
+  </li>
+
+  <li class="step" id="m5">
+    <span class="num" aria-hidden="true">5</span>
+    <section>
+      <h2>Sosial inteqrasiya və məşğulluq</h2>
+      <ul>
+        <li>Şəxsin bacarıqlarına uyğun peşə kurslarına yönləndirilməsi və işlə təmin olunması üçün <b>Məşğulluq Agentliyi</b> ilə inteqrasiya qurulur.</li>
+        <li>Müvəqqəti sığınacaqdan daimi yaşayış yerinə keçid planlaşdırılır: sosial mənzillər, kirayə dəstəyi və ya ailəyə qayıdış.</li>
+      </ul>
+    </section>
+  </li>
+
+  <li class="step" id="m6">
+    <span class="num" aria-hidden="true">6</span>
+    <section>
+      <h2>Monitorinq, qiymətləndirmə və arxivləşdirmə</h2>
+      <ul>
+        <li>Reabilitasiya prosesinin gedişatı mütəmadi izlənilir, ehtiyac olduqda fərdi plana düzəlişlər edilir.</li>
+        <li>Proses uğurla başa çatdıqdan sonra keys bağlanır. Məlumatlar məxfilik protokollarına uyğun olaraq <b>şifrələnmiş şəkildə</b> arxivləşdirilir.</li>
+      </ul>
+    </section>
+  </li>
+
+</ol>
+</main>
+
+<footer>Evsiz şəxslərin reabilitasiya prosesi: təsvir səhifəsi.</footer>
+</body>
+</html>
